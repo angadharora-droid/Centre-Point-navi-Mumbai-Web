@@ -62,7 +62,7 @@ export const roomAmenityIcons = [
 ]
 
 export const bookingUrl =
-  'https://app.axisrooms.com/beV2/searchHotel.html?paxInfo=2%7C0%7C%7C&allHotels=true&newBe=true&productId=167209&bookingEngineId=4807&rooms=1&searchId=-1&searchNumber=1'
+  'https://www.swiftbook.io/inst/#home?propertyId=301Nj2E0oCKGem0jKu1TkwMjU=&JDRN=Y'
 
 export const careersUrl = 'https://careers.centrepointgroup.in/'
 
